@@ -1,0 +1,6 @@
+@AspApiFlutter_HostAddress = http://localhost:5186
+
+GET {{AspApiFlutter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

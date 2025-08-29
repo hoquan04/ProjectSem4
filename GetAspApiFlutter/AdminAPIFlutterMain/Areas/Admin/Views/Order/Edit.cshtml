@@ -1,0 +1,65 @@
+﻿@model AdminAPIFlutterMain.Areas.Admin.Models.OrderDto
+
+@{
+    ViewData["Title"] = "Chỉnh sửa đơn hàng";
+
+    var statusList = new List<SelectListItem>
+    {
+        new SelectListItem { Value = "Pending", Text = "Chờ xử lý", Selected = Model.Status == "Pending" },
+        new SelectListItem { Value = "Processing", Text = "Đang xử lý", Selected = Model.Status == "Processing" },
+        new SelectListItem { Value = "Paid", Text = "Đã thanh toán", Selected = Model.Status == "Paid" },
+        new SelectListItem { Value = "Completed", Text = "Hoàn thành", Selected = Model.Status == "Completed" },
+        new SelectListItem { Value = "Cancelled", Text = "Đã hủy", Selected = Model.Status == "Cancelled" }
+    };
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Edit">
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-group">
+                <label asp-for="OrderCode" class="control-label"></label>
+                <input asp-for="OrderCode" class="form-control" readonly />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="UserName" class="control-label" readonly>Tên tài khoản</label>
+                <input asp-for="UserName" class="form-control" readonly />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Email" class="control-label"></label>
+                <input asp-for="Email" class="form-control" readonly />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="LastName" class="control-label">Họ</label>
+                <input asp-for="LastName" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="FirstName" class="control-label">Tên</label>
+                <input asp-for="FirstName" class="form-control" />
+            </div>
+
+           
+            <div class="form-group">
+                <label asp-for="CreatedDate" class="control-label">Ngày tạo</label>
+                <input asp-for="CreatedDate" class="form-control" readonly />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Status" class="control-label">Trạng thái</label>
+                <select asp-for="Status" asp-items="statusList" class="form-control"></select>
+            </div>
+
+            <div class="form-group mt-3">
+                <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>

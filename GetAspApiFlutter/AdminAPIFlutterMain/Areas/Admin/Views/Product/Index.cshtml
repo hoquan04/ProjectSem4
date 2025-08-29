@@ -1,0 +1,91 @@
+﻿@using AdminAPIFlutterMain.Areas.Admin.Models
+@using AdminAPIFlutterMain.Helpers
+@model PagedResponse<ProductModel>
+
+@{
+    ViewData["Title"] = "Danh sách sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+    int stt = (Model.PageNow - 1) * Model.PageSize + 1;
+}
+
+<div class="col-lg-12">
+    <div class="ibox-content">
+        <div class="row mb-4">
+            <form asp-action="Index" method="get" class="form-inline w-100 justify-content-between">
+                <div class="col-md-8 d-flex">
+                    <input type="text" name="Name" value="@Context.Request.Query["Name"]" class="form-control mr-2 w-100" placeholder="🔍 Tìm theo tên sản phẩm, thương hiệu, danh mục..." />
+                    <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+                </div>
+                <div class="col-md-4 text-right">
+                    <a asp-action="Create" class="btn btn-success">
+                        <i class="fa fa-plus-circle"></i> Thêm mới
+                    </a>
+                </div>
+            </form>
+        </div>
+
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Hình ảnh</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Thương hiệu</th>
+                        <th>Danh mục</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.Data)
+                    {
+                        <tr>
+                            <td>@(stt++)</td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(item.Image))
+                                {
+                                    <img src="@item.Image" alt="@item.Name" width="80" height="80" />
+                                }
+                            </td>
+                            <td>@item.Name</td>
+                            <td>@(item.Price.HasValue ? item.Price.Value.ToString("N0") + " đ" : "Chưa nhập")</td>
+
+                            <td>@item.BrandName</td>
+                            <td>@item.CategoryTitle</td>
+                            <td>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Sửa</a>
+                                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger" onclick="return confirm('Bạn có chắc chắn muốn xóa không?');">Xóa</a>
+                                <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-sm btn-info">Chi tiết</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Phân trang -->
+        <div class="text-right mt-3">
+            @if (Model.TotalPage > 1)
+            {
+                <nav>
+                    <ul class="pagination">
+                        @for (int i = 1; i <= Model.TotalPage; i++)
+                        {
+                            <li class="page-item @(i == Model.PageNow ? "active" : "")">
+                                <a class="page-link" href="@Url.Action("Index", new {
+                                    page = i,
+                                    Name = Context.Request.Query["Name"],
+                                    Price = Context.Request.Query["Price"],
+                                    BrandName = Context.Request.Query["BrandName"],
+                                    CategoryTitle = Context.Request.Query["CategoryTitle"]
+                                })">@i</a>
+                            </li>
+                        }
+                    </ul>
+                </nav>
+            }
+        </div>
+    </div>
+</div>

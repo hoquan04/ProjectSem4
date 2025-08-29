@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\Desktop\\GetAspApiFlutter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33D31BC7-3974-41D6-8C90-42687F246983}|..\\..\\..\\source\\repos\\GetAspApiFlutter\\AdminAPIFlutterMain\\AdminAPIFlutterMain.csproj|c:\\users\\admin\\source\\repos\\getaspapiflutter\\adminapifluttermain\\areas\\admin\\data\\apiconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF0A1208-397E-4C00-AD4C-A57E3C8834EE}|AspApiFlutter\\AspApiFlutter.csproj|c:\\users\\admin\\onedrive\\desktop\\getaspapiflutter\\aspapiflutter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AF0A1208-397E-4C00-AD4C-A57E3C8834EE}|AspApiFlutter\\AspApiFlutter.csproj|solutionrelative:aspapiflutter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF0A1208-397E-4C00-AD4C-A57E3C8834EE}|AspApiFlutter\\AspApiFlutter.csproj|c:\\users\\admin\\onedrive\\desktop\\getaspapiflutter\\aspapiflutter\\aspapiflutter.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{AF0A1208-397E-4C00-AD4C-A57E3C8834EE}|AspApiFlutter\\AspApiFlutter.csproj|solutionrelative:aspapiflutter\\aspapiflutter.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 224,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiConstants.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\GetAspApiFlutter\\AdminAPIFlutterMain\\Areas\\Admin\\Data\\ApiConstants.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\GetAspApiFlutter\\AdminAPIFlutterMain\\Areas\\Admin\\Data\\ApiConstants.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\GetAspApiFlutter\\AdminAPIFlutterMain\\Areas\\Admin\\Data\\ApiConstants.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\GetAspApiFlutter\\AdminAPIFlutterMain\\Areas\\Admin\\Data\\ApiConstants.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T12:13:01.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\GetAspApiFlutter\\AspApiFlutter\\appsettings.json",
+              "RelativeDocumentMoniker": "AspApiFlutter\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\GetAspApiFlutter\\AspApiFlutter\\appsettings.json",
+              "RelativeToolTip": "AspApiFlutter\\appsettings.json",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-06T12:12:02.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AspApiFlutter.http",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\GetAspApiFlutter\\AspApiFlutter\\AspApiFlutter.http",
+              "RelativeDocumentMoniker": "AspApiFlutter\\AspApiFlutter.http",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\GetAspApiFlutter\\AspApiFlutter\\AspApiFlutter.http",
+              "RelativeToolTip": "AspApiFlutter\\AspApiFlutter.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-06T12:12:00.919Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 87,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
